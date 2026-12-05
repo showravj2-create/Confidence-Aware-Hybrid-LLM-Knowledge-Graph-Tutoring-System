@@ -1,0 +1,517 @@
+id,problem,conclusion,candidate,preferred_next_step,classification,candidate_derivable,candidate_already_known,candidate_depth,target_depth
+1,2.2,H,(F+G),(F+G),optimal (local BFS path),True,False,1,2
+2,2.2,H,-I,-I,optimal (local BFS path),True,False,1,4
+3,2.3,N,N,N,optimal (local BFS path),True,False,1,1
+4,2.3,N,(-K+L),(-K+L),optimal (local BFS path),True,False,1,3
+5,2.3,N,(-K+L),(-K+L),optimal (local BFS path),True,False,1,3
+6,2.3,N,(M*N),(M*N),optimal (local BFS path),True,False,1,2
+7,2.3,N,(-K+L),(-K+L),optimal (local BFS path),True,False,1,3
+8,2.3,N,(M*N),(M*N),optimal (local BFS path),True,False,1,2
+9,2.4,(J+K),J,J,optimal (local BFS path),True,False,1,2
+10,2.4,(J+K),F,F,optimal (local BFS path),True,False,1,5
+11,2.4,(J+K),(G*-H),(G*-H),optimal (local BFS path),True,False,1,4
+12,2.4,(J+K),-H,-H,optimal (local BFS path),True,False,1,3
+13,2.4,(J+K),(J+K),(J+K),optimal (local BFS path),True,False,1,1
+14,2.4,(J+K),-H,-H,optimal (local BFS path),True,False,1,3
+15,2.4,(J+K),(G*-H),(G*-H),optimal (local BFS path),True,False,1,4
+16,2.4,(J+K),(G*-H),(G*-H),optimal (local BFS path),True,False,1,4
+17,2.4,(J+K),J,J,optimal (local BFS path),True,False,1,2
+18,2.4,(J+K),(J+K),(J+K),optimal (local BFS path),True,False,1,1
+19,2.4,(J+K),J,J,optimal (local BFS path),True,False,1,2
+20,2.4,(J+K),J,J,optimal (local BFS path),True,False,1,2
+21,2.4,(J+K),(G*-H),(G*-H),optimal (local BFS path),True,False,1,4
+22,2.4,(J+K),F,F,optimal (local BFS path),True,False,1,5
+23,2.4,(J+K),(J+K),(J+K),optimal (local BFS path),True,False,1,1
+24,2.4,(J+K),F,F,optimal (local BFS path),True,False,1,5
+25,2.5,(Q>R),(K*O),(K*O),optimal (local BFS path),True,False,1,3
+26,2.5,(Q>R),K,K,optimal (local BFS path),True,False,1,4
+27,2.5,(Q>R),K,K,optimal (local BFS path),True,False,1,4
+28,2.5,(Q>R),(Q>P),(Q>P),optimal (local BFS path),True,False,1,2
+29,2.5,(Q>R),(Q>P),(Q>P),optimal (local BFS path),True,False,1,2
+30,2.5,(Q>R),(K*O),(K*O),optimal (local BFS path),True,False,1,3
+31,2.5,(Q>R),(K*O),(K*O),optimal (local BFS path),True,False,1,3
+32,2.5,(Q>R),(K*O),(K*O),optimal (local BFS path),True,False,1,3
+33,2.6,-K,-N,-N,optimal (local BFS path),True,False,1,2
+34,2.6,-K,(-O+L),(-O+L),optimal (local BFS path),True,False,1,4
+35,2.6,-K,-N,-N,optimal (local BFS path),True,False,1,2
+36,2.6,-K,(M*-N),(M*-N),optimal (local BFS path),True,False,1,3
+37,2.6,-K,(M*-N),(M*-N),optimal (local BFS path),True,False,1,3
+38,2.6,-K,(M*-N),(M*-N),optimal (local BFS path),True,False,1,3
+39,2.6,-K,(-O+L),(-O+L),optimal (local BFS path),True,False,1,4
+40,2.6,-K,(M*-N),(M*-N),optimal (local BFS path),True,False,1,3
+41,2.6,-K,(-O+L),(-O+L),optimal (local BFS path),True,False,1,4
+42,2.6,-K,(M*-N),(M*-N),optimal (local BFS path),True,False,1,3
+43,2.7,(-R+N),(-Q+P),(-Q+P),optimal (local BFS path),True,False,1,5
+44,2.7,(-R+N),S,S,optimal (local BFS path),True,False,1,4
+45,2.7,(-R+N),(-Q+P),(-Q+P),optimal (local BFS path),True,False,1,5
+46,2.7,(-R+N),(-T*S),(-T*S),optimal (local BFS path),True,False,1,3
+47,2.7,(-R+N),(-R+N),(-R+N),optimal (local BFS path),True,False,1,1
+48,2.7,(-R+N),-Q,-Q,optimal (local BFS path),True,False,1,6
+49,3.2,-Z,(-F*-K),(C+D),valid-alternative,True,False,2,4
+50,3.2,-Z,(-F*-K),(-F*-K),optimal (local BFS path),True,False,1,3
+51,3.3,(-B*H),C,C,optimal (local BFS path),True,False,1,4
+52,3.3,(-B*H),(C+D),(C+D),optimal (local BFS path),True,False,1,3
+53,3.3,(-B*H),(C+D),(C+D),optimal (local BFS path),True,False,1,3
+54,3.3,(-B*H),-B,-B,optimal (local BFS path),True,False,1,4
+55,3.3,(-B*H),C,C,optimal (local BFS path),True,False,1,4
+56,3.3,(-B*H),C,C,optimal (local BFS path),True,False,1,4
+57,3.3,(-B*H),(B>U),(B>U),optimal (local BFS path),True,False,1,3
+58,3.3,(-B*H),(B>U),(B>U),optimal (local BFS path),True,False,1,4
+59,3.3,(-B*H),-B,-B,optimal (local BFS path),True,False,1,3
+60,3.3,(-B*H),(-B*H),(-B*H),optimal (local BFS path),True,False,1,1
+61,3.3,(-B*H),(C+D),(C+D),optimal (local BFS path),True,False,1,3
+62,3.3,(-B*H),H,H,optimal (local BFS path),True,False,1,2
+63,3.3,(-B*H),(-B*H),(-B*H),optimal (local BFS path),True,False,1,1
+64,3.3,(-B*H),C,(L+C),valid-alternative,True,False,2,5
+65,3.3,(-B*H),H,H,optimal (local BFS path),True,False,1,2
+66,3.3,(-B*H),(L+C),(B>U),valid-alternative,True,False,1,5
+67,3.3,(-B*H),(L+C),(B>U),valid-alternative,True,False,1,5
+68,3.3,(-B*H),-B,-B,optimal (local BFS path),True,False,1,5
+69,3.4,Y,-I,-I,optimal (local BFS path),True,False,1,5
+70,3.4,Y,(S>D),(S>D),optimal (local BFS path),True,False,1,4
+71,3.4,Y,(-S+Q),(-S+Q),optimal (local BFS path),True,False,1,2
+72,3.4,Y,-S,-S,optimal (local BFS path),True,False,1,3
+73,3.4,Y,(-S+Q),(-S+Q),optimal (local BFS path),True,False,1,2
+74,3.4,Y,-S,-S,optimal (local BFS path),True,False,1,3
+75,3.4,Y,Y,Y,optimal (local BFS path),True,False,1,1
+76,3.4,Y,(S>D),(S>D),optimal (local BFS path),True,False,1,4
+77,3.4,Y,(S>D),(S>D),optimal (local BFS path),True,False,1,4
+78,3.4,Y,(-S+Q),(-S+Q),optimal (local BFS path),True,False,1,2
+79,3.4,Y,-S,-S,optimal (local BFS path),True,False,1,3
+80,3.4,Y,-S,-S,optimal (local BFS path),True,False,1,3
+81,3.4,Y,(S>D),(S>D),optimal (local BFS path),True,False,1,4
+82,3.4,Y,(-S+Q),(-S+Q),optimal (local BFS path),True,False,1,2
+83,3.4,Y,(-S+Q),(-S+Q),optimal (local BFS path),True,False,1,2
+84,3.4,Y,(S>D),(S>D),optimal (local BFS path),True,False,1,4
+85,3.4,Y,Y,Y,optimal (local BFS path),True,False,1,1
+86,3.4,Y,-I,-I,optimal (local BFS path),True,False,1,5
+87,3.4,Y,-S,-S,optimal (local BFS path),True,False,1,3
+88,3.4,Y,(-S+Q),(-S+Q),optimal (local BFS path),True,False,1,2
+89,3.4,Y,-I,-I,optimal (local BFS path),True,False,1,5
+90,3.4,Y,-S,-S,optimal (local BFS path),True,False,1,3
+91,3.4,Y,(S>D),(S>D),optimal (local BFS path),True,False,1,4
+92,3.4,Y,Y,Y,optimal (local BFS path),True,False,1,1
+93,3.4,Y,(-S+Q),(-S+Q),optimal (local BFS path),True,False,1,2
+94,3.5,(-C+-D),-D,-D,optimal (local BFS path),True,False,1,2
+95,3.5,(-C+-D),-F,-F,optimal (local BFS path),True,False,1,4
+96,3.5,(-C+-D),-D,-D,optimal (local BFS path),True,False,1,2
+97,3.5,(-C+-D),-F,-F,optimal (local BFS path),True,False,1,4
+98,3.5,(-C+-D),(-C+-D),(-C+-D),optimal (local BFS path),True,False,1,1
+99,3.5,(-C+-D),(-C+-D),(-C+-D),optimal (local BFS path),True,False,1,1
+100,3.5,(-C+-D),-(-K+-Z),-(-K+-Z),optimal (local BFS path),True,False,1,3
+101,3.5,(-C+-D),(-C+-D),(-C+-D),optimal (local BFS path),True,False,1,1
+102,3.5,(-C+-D),C,(-C+-D),valid-alternative,True,False,1,1
+103,3.5,(-C+-D),-D,-D,optimal (local BFS path),True,False,1,2
+104,3.5,(-C+-D),(-(-K+-Z)>-D),-(-K+-Z),valid-alternative,True,False,1,3
+105,3.5,(-C+-D),(C+F),(-C+-D),valid-alternative,True,False,1,1
+106,3.5,(-C+-D),-F,-F,optimal (local BFS path),True,False,1,4
+107,3.5,(-C+-D),-(-K+-Z),-(-K+-Z),optimal (local BFS path),True,False,1,3
+108,3.5,(-C+-D),(-C+-D),(-C+-D),optimal (local BFS path),True,False,1,1
+109,3.5,(-C+-D),-F,-F,optimal (local BFS path),True,False,1,4
+110,3.5,(-C+-D),C,(-C+-D),valid-alternative,True,False,1,1
+111,3.5,(-C+-D),-(-K+-Z),-(-K+-Z),optimal (local BFS path),True,False,1,3
+112,3.5,(-C+-D),-F,-F,optimal (local BFS path),True,False,1,4
+113,3.6,Y,(S>Y),D,valid-alternative,True,False,1,3
+114,3.6,Y,(D+Y),(D+Y),optimal (local BFS path),True,False,1,2
+115,3.6,Y,(D+Y),(D+Y),optimal (local BFS path),True,False,1,2
+116,3.6,Y,Y,(D+Y),valid-alternative,True,False,2,2
+117,3.6,Y,Y,(I*Q),valid-alternative,True,False,4,4
+118,3.6,Y,D,-(S>Y),valid-alternative,True,False,3,5
+119,3.6,Y,(D+Y),(D+Y),optimal (local BFS path),True,False,1,2
+120,3.6,Y,S,(I*Q),valid-alternative,True,False,4,4
+121,3.6,Y,(I*Q),(I*Q),optimal (local BFS path),True,False,1,4
+122,3.6,Y,D,D,optimal (local BFS path),True,False,1,3
+123,3.6,Y,Y,Y,optimal (local BFS path),True,False,1,1
+124,3.6,Y,-(-S+Y),(I*Q),valid-alternative,True,False,1,4
+125,3.6,Y,(S>Y),(I*Q),valid-alternative,True,False,1,4
+126,3.6,Y,D,D,optimal (local BFS path),True,False,1,3
+127,3.6,Y,(I*Q),(I*Q),optimal (local BFS path),True,False,1,4
+128,3.6,Y,(I*Q),(I*Q),optimal (local BFS path),True,False,1,4
+129,3.6,Y,(--S*-Y),(I*Q),valid-alternative,True,False,1,4
+130,3.6,Y,S,(I*Q),valid-alternative,True,False,4,4
+131,3.6,Y,-(-S+Y),(I*Q),valid-alternative,True,False,1,4
+132,3.6,Y,(--S*-Y),(I*Q),valid-alternative,True,False,1,4
+133,3.6,Y,S,(D+Y),valid-alternative,True,False,2,2
+134,3.6,Y,(--S*-Y),(D+Y),valid-alternative,True,False,1,2
+135,3.6,Y,(S>Y),-(S>Y),valid-alternative,True,False,1,5
+136,3.6,Y,(I*Q),(I*Q),optimal (local BFS path),True,False,1,4
+137,3.6,Y,--S,(D+Y),valid-alternative,True,False,1,2
+138,3.6,Y,--S,(I*Q),valid-alternative,True,False,1,4
+139,3.6,Y,(D+Y),(D+Y),optimal (local BFS path),True,False,1,2
+140,3.6,Y,(S>Y),(I*Q),valid-alternative,True,False,1,4
+141,3.6,Y,-(S>Y),-(S>Y),optimal (local BFS path),True,False,1,5
+142,3.6,Y,-(S>Y),-(S>Y),optimal (local BFS path),True,False,1,5
+143,3.6,Y,(S>Y),-(S>Y),valid-alternative,True,False,1,5
+144,3.6,Y,Y,Y,optimal (local BFS path),True,False,1,1
+145,3.6,Y,-(-S+Y),D,valid-alternative,True,False,1,3
+146,3.6,Y,D,D,optimal (local BFS path),True,False,1,3
+147,3.6,Y,S,(I*Q),valid-alternative,True,False,4,4
+148,3.6,Y,-(-S+Y),D,valid-alternative,True,False,1,3
+149,3.6,Y,(S*-Y),(I*Q),valid-alternative,True,False,1,4
+150,3.6,Y,S,(I*Q),valid-alternative,True,False,4,4
+151,3.6,Y,S,(I*Q),valid-alternative,True,False,4,4
+152,3.6,Y,S,D,valid-alternative,True,False,3,3
+153,3.6,Y,-(-S+Y),(I*Q),valid-alternative,True,False,1,4
+154,3.6,Y,D,D,optimal (local BFS path),True,False,1,3
+155,3.6,Y,(S*-Y),(I*Q),valid-alternative,True,False,1,4
+156,3.6,Y,-(S>Y),(I*Q),already-known (not a new step),False,True,0,4
+157,3.6,Y,D,-(S>Y),valid-alternative,True,False,3,5
+158,3.6,Y,S,(I*Q),valid-alternative,True,False,4,4
+159,3.6,Y,(--S*-Y),(I*Q),valid-alternative,True,False,1,4
+160,3.6,Y,-(S>Y),(D+Y),valid-alternative,True,False,1,2
+161,3.6,Y,-(-S+Y),(D+Y),valid-alternative,True,False,1,2
+162,3.6,Y,(--S*-Y),(D+Y),valid-alternative,True,False,1,2
+163,3.6,Y,--S,(D+Y),valid-alternative,True,False,1,2
+164,3.6,Y,(D+Y),(D+Y),optimal (local BFS path),True,False,1,2
+165,3.6,Y,(S*-Y),(I*Q),valid-alternative,True,False,1,4
+166,3.6,Y,(I*Q),(I*Q),optimal (local BFS path),True,False,1,4
+167,3.7,(-K*-O),(-S+T),(-S+T),optimal (local BFS path),True,False,1,5
+168,3.7,(-K*-O),-K,-R,valid-alternative,True,False,2,3
+169,3.7,(-K*-O),(-R+P),(-R+P),optimal (local BFS path),True,False,1,5
+170,3.7,(-K*-O),(K>P),(-S+T),valid-alternative,True,False,1,5
+171,3.7,(-K*-O),(-S+T),(-S+T),optimal (local BFS path),True,False,1,5
+172,3.7,(-K*-O),(-R+P),(-R+P),optimal (local BFS path),True,False,1,5
+173,3.7,(-K*-O),-O,-K,valid-alternative,True,False,1,2
+174,3.7,(-K*-O),-P,-P,optimal (local BFS path),True,False,1,4
+175,3.7,(-K*-O),(R>P),(-S+T),valid-alternative,True,False,1,5
+176,4.1,(U>A),-O,(-W>A),valid-alternative,True,False,1,5
+177,4.1,(U>A),(U>-W),(-W>A),valid-alternative,True,False,1,2
+178,4.1,(U>A),--(U>K),(-W>A),valid-alternative,True,False,1,3
+179,4.1,(U>A),(-W>A),(-W>A),optimal (local BFS path),True,False,1,2
+180,4.2,(N+O),G,-L,valid-alternative,True,False,1,5
+181,4.2,(N+O),K,K,optimal (local BFS path),True,False,1,5
+182,4.2,(N+O),-J,-J,optimal (local BFS path),True,False,1,5
+183,4.2,(N+O),-L,-L,optimal (local BFS path),True,False,1,5
+184,4.2,(N+O),-J,-J,optimal (local BFS path),True,False,1,4
+185,4.2,(N+O),N,N,optimal (local BFS path),True,False,1,2
+186,4.2,(N+O),(G*-J),(G*-J),optimal (local BFS path),True,False,1,3
+187,4.2,(N+O),(-L>-J),-J,valid-alternative,True,False,1,4
+188,4.2,(N+O),G,G,optimal (local BFS path),True,False,1,4
+189,4.2,(N+O),K,K,optimal (local BFS path),True,False,1,5
+190,4.3,(-N+P),(-N+P),(-N+P),optimal (local BFS path),True,False,1,1
+191,4.3,(-N+P),-J,-J,optimal (local BFS path),True,False,1,3
+192,4.3,(-N+P),-G,K,valid-alternative,True,False,1,5
+193,4.3,(-N+P),K,K,optimal (local BFS path),True,False,1,5
+194,4.3,(-N+P),-N,-N,optimal (local BFS path),True,False,1,2
+195,4.3,(-N+P),(K*L),(K*L),optimal (local BFS path),True,False,1,4
+196,4.3,(-N+P),(N>J),(N>J),optimal (local BFS path),True,False,1,3
+197,4.3,(-N+P),-N,-N,optimal (local BFS path),True,False,1,2
+198,4.3,(-N+P),(-N+P),(-N+P),optimal (local BFS path),True,False,1,1
+199,4.3,(-N+P),-G,-G,optimal (local BFS path),True,False,1,4
+200,4.3,(-N+P),-J,K,valid-alternative,True,False,1,5
+201,4.3,(-N+P),-J,(K*L),valid-alternative,True,False,1,4
+202,4.3,(-N+P),(-(K*L)+(N>J)),(N>J),valid-alternative,True,False,1,3
+203,4.3,(-N+P),(N>J),(N>J),optimal (local BFS path),True,False,1,3
+204,4.3,(-N+P),(K*L),(K*L),optimal (local BFS path),True,False,1,4
+205,4.4,(D+G),((B+S)>(D+G)),((B+S)>(D+G)),optimal (local BFS path),True,False,1,2
+206,4.4,(D+G),(D+G),((B+S)>(D+G)),valid-alternative,True,False,2,2
+207,4.4,(D+G),(-D>--S),((B+S)>(D+G)),valid-alternative,True,False,1,2
+208,4.4,(D+G),(-S>D),((B+S)>(D+G)),valid-alternative,True,False,1,2
+209,4.4,(D+G),((B+S)>(D+G)),((B+S)>(D+G)),optimal (local BFS path),True,False,1,2
+210,4.4,(D+G),((B+S)>(D+G)),((B+S)>(D+G)),optimal (local BFS path),True,False,1,2
+211,4.4,(D+G),(-B>--S),((B+S)>(D+G)),valid-alternative,True,False,1,2
+212,4.4,(D+G),(-D>S),((B+S)>(D+G)),valid-alternative,True,False,1,2
+213,4.4,(D+G),(-S>D),((B+S)>(D+G)),valid-alternative,True,False,1,2
+214,4.4,(D+G),(D+G),(D+G),optimal (local BFS path),True,False,1,1
+215,4.4,(D+G),((B+S)>(D+G)),((B+S)>(D+G)),optimal (local BFS path),True,False,1,2
+216,4.4,(D+G),(B+S),(B+S),optimal (local BFS path),True,False,1,2
+217,4.4,(D+G),((B+S)>(D+G)),((B+S)>(D+G)),optimal (local BFS path),True,False,1,2
+218,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+219,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+220,4.5,((B+F)*G),-D,-D,optimal (local BFS path),True,False,1,3
+221,4.5,((B+F)*G),((A+-D)>(B+F)),F,valid-alternative,True,False,1,3
+222,4.5,((B+F)*G),G,F,valid-alternative,True,False,1,3
+223,4.5,((B+F)*G),((A+-D)>(B+F)),-D,valid-alternative,True,False,1,4
+224,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+225,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+226,4.5,((B+F)*G),-D,-D,optimal (local BFS path),True,False,1,4
+227,4.5,((B+F)*G),-D,(-D>F),valid-alternative,True,False,1,4
+228,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+229,4.5,((B+F)*G),F,F,optimal (local BFS path),True,False,1,3
+230,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+231,4.5,((B+F)*G),G,(-D>F),valid-alternative,True,False,1,4
+232,4.5,((B+F)*G),G,G,optimal (local BFS path),True,False,1,2
+233,4.5,((B+F)*G),((B+F)*G),((B+F)*G),optimal (local BFS path),True,False,1,1
+234,4.5,((B+F)*G),(D+G),(D+G),optimal (local BFS path),True,False,1,3
+235,4.5,((B+F)*G),(D+G),(D+G),optimal (local BFS path),True,False,1,3
+236,4.5,((B+F)*G),F,F,optimal (local BFS path),True,False,1,3
+237,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+238,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,3
+239,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,3
+240,4.5,((B+F)*G),G,(B+F),valid-alternative,True,False,1,2
+241,4.5,((B+F)*G),F,F,optimal (local BFS path),True,False,1,3
+242,4.5,((B+F)*G),(D+G),(D+G),optimal (local BFS path),True,False,1,3
+243,4.5,((B+F)*G),G,G,optimal (local BFS path),True,False,1,2
+244,4.5,((B+F)*G),(D+G),F,valid-alternative,True,False,1,3
+245,4.5,((B+F)*G),-D,-D,optimal (local BFS path),True,False,1,4
+246,4.5,((B+F)*G),F,F,optimal (local BFS path),True,False,1,3
+247,4.5,((B+F)*G),-D,-D,optimal (local BFS path),True,False,1,4
+248,4.5,((B+F)*G),G,G,optimal (local BFS path),True,False,1,2
+249,4.5,((B+F)*G),G,G,optimal (local BFS path),True,False,1,2
+250,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+251,4.5,((B+F)*G),((B+F)*G),((B+F)*G),optimal (local BFS path),True,False,1,1
+252,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+253,4.5,((B+F)*G),(D+G),(-D>F),valid-alternative,True,False,1,4
+254,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+255,4.5,((B+F)*G),F,F,optimal (local BFS path),True,False,1,3
+256,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+257,4.5,((B+F)*G),((A+-D)>(B+F)),F,valid-alternative,True,False,1,3
+258,4.5,((B+F)*G),G,F,valid-alternative,True,False,1,3
+259,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+260,4.5,((B+F)*G),-D,(-D>F),valid-alternative,True,False,1,4
+261,4.5,((B+F)*G),F,F,optimal (local BFS path),True,False,1,3
+262,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+263,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+264,4.5,((B+F)*G),-D,(-D>F),valid-alternative,True,False,1,4
+265,4.5,((B+F)*G),G,G,optimal (local BFS path),True,False,1,2
+266,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+267,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,3
+268,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+269,4.5,((B+F)*G),(-D>F),(-D>F),optimal (local BFS path),True,False,1,4
+270,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+271,4.5,((B+F)*G),(B+F),(B+F),optimal (local BFS path),True,False,1,2
+272,4.6,(X+S),(T>S),(T>S),optimal (local BFS path),True,False,1,3
+273,4.6,(X+S),(-X>Y),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+274,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+275,4.6,(X+S),(-X>--Y),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+276,4.6,(X+S),(-Y>X),(-Y>X),optimal (local BFS path),True,False,1,3
+277,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+278,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+279,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+280,4.6,(X+S),--Z,(-Y>X),valid-alternative,True,False,1,3
+281,4.6,(X+S),(T>S),Z,valid-alternative,True,False,1,4
+282,4.6,(X+S),(-X>Y),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+283,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+284,4.6,(X+S),-W,(-Y>X),valid-alternative,True,False,1,4
+285,4.6,(X+S),-W,-W,optimal (local BFS path),True,False,1,4
+286,4.6,(X+S),(X+S),(X+S),optimal (local BFS path),True,False,1,1
+287,4.6,(X+S),(T>S),(T>S),optimal (local BFS path),True,False,1,3
+288,4.6,(X+S),-W,Z,valid-alternative,True,False,1,4
+289,4.6,(X+S),(Y>S),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+290,4.6,(X+S),(-Y>X),(-Y>X),optimal (local BFS path),True,False,1,3
+291,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+292,4.6,(X+S),Z,Z,optimal (local BFS path),True,False,1,4
+293,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+294,4.6,(X+S),Z,Z,optimal (local BFS path),True,False,1,4
+295,4.6,(X+S),Z,Z,optimal (local BFS path),True,False,1,4
+296,4.6,(X+S),(Y+X),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+297,4.6,(X+S),(Y>S),Z,valid-alternative,True,False,1,4
+298,4.6,(X+S),Z,Z,optimal (local BFS path),True,False,1,4
+299,4.6,(X+S),(-X>--Y),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+300,4.6,(X+S),(-X>--Y),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+301,4.6,(X+S),(-Y>X),(-Y>X),optimal (local BFS path),True,False,1,3
+302,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+303,4.6,(X+S),(-X>S),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+304,4.6,(X+S),((-Y+T)>(X+S)),((-Y+T)>(X+S)),optimal (local BFS path),True,False,1,2
+305,4.6,(X+S),(Y>T),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+306,4.6,(X+S),(Y>S),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+307,4.6,(X+S),(-X>--Y),((-Y+T)>(X+S)),valid-alternative,True,False,1,2
+308,4.7,(A+-B),(H+-G),((-G+H)>(A+-B)),valid-alternative,True,False,1,2
+309,4.7,(A+-B),P,(Q>A),valid-alternative,True,False,1,4
+310,4.7,(A+-B),(--B>-H),((-G+H)>(A+-B)),valid-alternative,True,False,1,2
+311,4.7,(A+-B),(-G+H),(-G>A),valid-alternative,True,False,1,3
+312,4.7,(A+-B),((-G+H)>(A+-B)),((-G+H)>(A+-B)),optimal (local BFS path),True,False,1,2
+313,4.7,(A+-B),P,(Q>A),valid-alternative,True,False,1,4
+314,4.7,(A+-B),((-G+H)>(A+-B)),((-G+H)>(A+-B)),optimal (local BFS path),True,False,1,2
+315,4.7,(A+-B),(Q>A),(Q>A),optimal (local BFS path),True,False,1,4
+316,4.7,(A+-B),(-G>A),(-G>A),optimal (local BFS path),True,False,1,3
+317,4.7,(A+-B),((-G+H)>(A+-B)),((-G+H)>(A+-B)),optimal (local BFS path),True,False,1,2
+318,4.7,(A+-B),(-G+H),(Q>A),valid-alternative,True,False,1,4
+319,4.7,(A+-B),(Q>A),(Q>A),optimal (local BFS path),True,False,1,4
+320,4.7,(A+-B),(G+A),((-G+H)>(A+-B)),valid-alternative,True,False,1,3
+321,4.7,(A+-B),(-G>A),(-G>A),optimal (local BFS path),True,False,1,3
+322,4.7,(A+-B),P,((-G+H)>(A+-B)),valid-alternative,True,False,1,3
+323,4.7,(A+-B),P,((-G+H)>(A+-B)),valid-alternative,True,False,1,3
+324,4.7,(A+-B),(-G+H),(-G>A),valid-alternative,True,False,1,3
+325,5.1,(R>-G),(Z>-G),(--Z>-G),valid-alternative,True,False,2,3
+326,5.1,(R>-G),(R>Z),(R>Z),optimal (local BFS path),True,False,1,3
+327,5.1,(R>-G),(--Z>-G),(--Z>-G),optimal (local BFS path),True,False,1,3
+328,5.2,(-Y*-L),-Y,-F,valid-alternative,True,False,1,3
+329,5.3,-(Y+F),-Y,-Y,optimal (local BFS path),True,False,1,3
+330,5.3,-(Y+F),-(Y+F),(-Y*-F),valid-alternative,True,False,2,2
+331,5.3,-(Y+F),-Y,-Y,optimal (local BFS path),True,False,1,3
+332,5.3,-(Y+F),-(Y+F),-(Y+F),optimal (local BFS path),True,False,1,1
+333,5.3,-(Y+F),(-Y*-F),(-Y*-F),optimal (local BFS path),True,False,1,2
+334,5.3,-(Y+F),-F,-F,optimal (local BFS path),True,False,1,4
+335,5.4,(G>-B),(B>-G),(-A>-B),valid-alternative,True,False,1,2
+336,5.4,(G>-B),(G>-A),(G>-A),optimal (local BFS path),True,False,1,2
+337,5.4,(G>-B),(G>-A),(G>-A),optimal (local BFS path),True,False,1,2
+338,5.4,(G>-B),(A>-G),(-A>-B),valid-alternative,True,False,1,2
+339,5.4,(G>-B),(-A>-B),(-A>-B),optimal (local BFS path),True,False,1,2
+340,5.4,(G>-B),(G>-A),(-A>-B),valid-alternative,True,False,1,2
+341,5.4,(G>-B),(-G+-A),(-A>-B),valid-alternative,True,False,1,3
+342,5.4,(G>-B),(G>-B),(G>-B),optimal (local BFS path),True,False,1,1
+343,5.4,(G>-B),(-A>-B),(-A>-B),optimal (local BFS path),True,False,1,2
+344,5.4,(G>-B),(-A>-B),(-A>-B),optimal (local BFS path),True,False,1,2
+345,5.4,(G>-B),(G>-A),(G>-A),optimal (local BFS path),True,False,1,2
+346,5.4,(G>-B),(-A>-B),(-A>-B),optimal (local BFS path),True,False,1,2
+347,5.4,(G>-B),(G>-B),(G>-B),optimal (local BFS path),True,False,1,1
+348,5.4,(G>-B),(G>-A),(-A>-B),valid-alternative,True,False,1,2
+349,5.5,(-B+D),(-B+D),(-B+D),optimal (local BFS path),True,False,1,1
+350,5.5,(-B+D),(-B+G),(-B+G),optimal (local BFS path),True,False,1,4
+351,5.5,(-B+D),(B>D),(B>D),optimal (local BFS path),True,False,1,2
+352,5.5,(-B+D),(--G+-B),(--G+-B),optimal (local BFS path),True,False,1,6
+353,5.5,(-B+D),(B>G),(B>G),optimal (local BFS path),True,False,1,3
+354,5.5,(-B+D),(-B+G),(-B+G),optimal (local BFS path),True,False,1,4
+355,5.5,(-B+D),(B>G),(B>G),optimal (local BFS path),True,False,1,3
+356,5.5,(-B+D),(G+-B),(G+-B),optimal (local BFS path),True,False,1,5
+357,5.5,(-B+D),(B>D),(B>D),optimal (local BFS path),True,False,1,2
+358,5.5,(-B+D),(B>G),(-B+G),valid-alternative,True,False,2,4
+359,5.5,(-B+D),(B>G),(B>G),optimal (local BFS path),True,False,1,3
+360,5.5,(-B+D),(G+-B),(G+-B),optimal (local BFS path),True,False,1,5
+361,5.5,(-B+D),(G+-B),(G+-B),optimal (local BFS path),True,False,1,5
+362,5.5,(-B+D),(-B+G),(-B+G),optimal (local BFS path),True,False,1,4
+363,5.6,(M*-Z),(-M>-K),(-M>-K),optimal (local BFS path),True,False,1,6
+364,5.6,(M*-Z),M,(-M>-K),valid-alternative,True,False,1,6
+365,5.6,(M*-Z),K,((-M+Z)>(-K+R)),valid-alternative,True,False,1,5
+366,5.6,(M*-Z),(--M*-Z),(--M*-Z),optimal (local BFS path),True,False,1,2
+367,5.6,(M*-Z),-(-M+Z),-(-M+Z),optimal (local BFS path),True,False,1,3
+368,5.6,(M*-Z),-Z,(-M>-K),valid-alternative,True,False,1,6
+369,5.6,(M*-Z),-R,(-M>-K),valid-alternative,True,False,1,6
+370,5.6,(M*-Z),((-M+Z)>(-K+R)),((-M+Z)>(-K+R)),optimal (local BFS path),True,False,1,5
+371,5.6,(M*-Z),((-M+Z)>(-K+R)),((-M+Z)>(-K+R)),optimal (local BFS path),True,False,1,5
+372,5.6,(M*-Z),(-M>-K),(-M>-K),optimal (local BFS path),True,False,1,6
+373,5.6,(M*-Z),((-M+Z)>(K>R)),((-M+Z)>(K>R)),optimal (local BFS path),True,False,1,4
+374,5.6,(M*-Z),((-M+Z)>(K>R)),((-M+Z)>(K>R)),optimal (local BFS path),True,False,1,4
+375,5.6,(M*-Z),K,(-M>-K),valid-alternative,True,False,1,6
+376,5.6,(M*-Z),K,(-M>-K),valid-alternative,True,False,1,6
+377,5.6,(M*-Z),(K*-R),(-M>-K),valid-alternative,True,False,1,6
+378,5.6,(M*-Z),((-M+Z)>(-K+R)),((-M+Z)>(-K+R)),optimal (local BFS path),True,False,1,5
+379,5.6,(M*-Z),(-M>-K),(-M>-K),optimal (local BFS path),True,False,1,6
+380,5.6,(M*-Z),-R,(-M>-K),valid-alternative,True,False,1,6
+381,5.6,(M*-Z),-(-M+Z),-(-M+Z),optimal (local BFS path),True,False,1,3
+382,5.6,(M*-Z),-(-M+Z),-(-M+Z),optimal (local BFS path),True,False,1,3
+383,5.6,(M*-Z),((-M+Z)>(K>R)),((-M+Z)>(K>R)),optimal (local BFS path),True,False,1,4
+384,5.6,(M*-Z),((-M+Z)>(-K+R)),((-M+Z)>(-K+R)),optimal (local BFS path),True,False,1,5
+385,5.6,(M*-Z),(K*-R),(-M>-K),valid-alternative,True,False,1,6
+386,5.6,(M*-Z),-(-M+Z),-(-M+Z),optimal (local BFS path),True,False,1,3
+387,5.6,(M*-Z),-R,(-M>-K),valid-alternative,True,False,1,6
+388,5.6,(M*-Z),((-M+Z)>(K>R)),((-M+Z)>(K>R)),optimal (local BFS path),True,False,1,4
+389,5.6,(M*-Z),((-M+Z)>(K>R)),((-M+Z)>(K>R)),optimal (local BFS path),True,False,1,4
+390,5.6,(M*-Z),((-M+Z)>(-K+R)),((-M+Z)>(-K+R)),optimal (local BFS path),True,False,1,5
+391,5.6,(M*-Z),(-M>-K),(-M>-K),optimal (local BFS path),True,False,1,6
+392,5.6,(M*-Z),--K,((-M+Z)>(-K+R)),valid-alternative,True,False,1,5
+393,5.6,(M*-Z),(-M>-K),(-M>-K),optimal (local BFS path),True,False,1,6
+394,5.6,(M*-Z),(-M>-K),(-M>-K),optimal (local BFS path),True,False,1,6
+395,5.6,(M*-Z),((-M+Z)>(K>R)),((-M+Z)>(K>R)),optimal (local BFS path),True,False,1,4
+396,5.6,(M*-Z),M,(-M>-K),valid-alternative,True,False,1,6
+397,5.6,(M*-Z),(--M*-Z),(--M*-Z),optimal (local BFS path),True,False,1,2
+398,5.6,(M*-Z),-R,(-M>-K),valid-alternative,True,False,1,6
+399,5.6,(M*-Z),(--K*-R),(-M>-K),valid-alternative,True,False,1,6
+400,5.6,(M*-Z),(K*-R),(-M>-K),valid-alternative,True,False,1,6
+401,5.6,(M*-Z),(K*-R),(-M>-K),valid-alternative,True,False,1,6
+402,5.6,(M*-Z),(--K*-R),(-M>-K),valid-alternative,True,False,1,6
+403,5.6,(M*-Z),((-M+Z)>(-K+R)),((-M+Z)>(-K+R)),optimal (local BFS path),True,False,1,5
+404,5.6,(M*-Z),(-M>-K),(-M>-K),optimal (local BFS path),True,False,1,6
+405,5.7,(-D>-A),(-D>-A),(B>-A),valid-alternative,True,False,2,2
+406,5.7,(-D>-A),(-D>B),(-D>B),optimal (local BFS path),True,False,1,2
+407,5.7,(-D>-A),(-D>B),(-D>B),optimal (local BFS path),True,False,1,3
+408,5.7,(-D>-A),(--B>-A),(--B>-A),optimal (local BFS path),True,False,1,3
+409,5.7,(-D>-A),(B>-A),(B>-A),optimal (local BFS path),True,False,1,2
+410,5.7,(-D>-A),(A>-B),(-D>B),valid-alternative,True,False,1,4
+411,5.7,(-D>-A),(-D>B),(-D>B),optimal (local BFS path),True,False,1,3
+412,5.7,(-D>-A),(A>D),(--B>-A),valid-alternative,True,False,1,3
+413,5.7,(-D>-A),(B>-A),(-D>B),valid-alternative,True,False,1,2
+414,6.1,-N,(-E*-T),(-E*-T),optimal (local BFS path),True,False,1,3
+415,6.1,-N,(-E*-T),(-E*-T),optimal (local BFS path),True,False,1,3
+416,6.1,-N,-T,-T,optimal (local BFS path),True,False,1,2
+417,6.3,W,(-(-K+N)+W),-K,valid-alternative,True,False,1,4
+418,6.3,W,(W+(K*-N)),-K,valid-alternative,True,False,3,4
+419,6.3,W,(-K+--N),(-K+--N),optimal (local BFS path),True,False,1,3
+420,6.3,W,-(K*-N),-(K*-N),optimal (local BFS path),True,False,1,2
+421,6.3,W,(-K+--N),(-K+--N),optimal (local BFS path),True,False,1,3
+422,6.3,W,-K,-K,optimal (local BFS path),True,False,1,4
+423,6.3,W,-K,-K,optimal (local BFS path),True,False,1,4
+424,6.3,W,(-K+--N),(-K+--N),optimal (local BFS path),True,False,1,3
+425,6.3,W,((-K+--N)>W),(-K+--N),valid-alternative,True,False,1,3
+426,6.3,W,(-K+--N),(-K+--N),optimal (local BFS path),True,False,1,3
+427,6.4,W,--(H+F),--(H+F),optimal (local BFS path),True,False,1,4
+428,6.4,W,(H+F),(H+F),optimal (local BFS path),True,False,1,5
+429,6.4,W,(W+-H),(H+F),valid-alternative,True,False,1,5
+430,6.4,W,(W+(-H*-F)),(H+F),valid-alternative,True,False,1,5
+431,6.4,W,((H+F)>W),(H+F),valid-alternative,True,False,1,5
+432,6.4,W,((H+F)>W),--(H+F),valid-alternative,True,False,1,4
+433,6.4,W,(H+F),(H+F),optimal (local BFS path),True,False,1,5
+434,6.4,W,-(-H*-F),-(-H*-F),optimal (local BFS path),True,False,1,3
+435,6.4,W,((W+-H)*(W+-F)),(H+F),valid-alternative,True,False,1,5
+436,6.4,W,(H+F),(H+F),optimal (local BFS path),True,False,1,5
+437,6.4,W,(H+F),(H+F),optimal (local BFS path),True,False,1,5
+438,6.4,W,(W+(-H*-F)),(H+F),valid-alternative,True,False,1,5
+439,6.4,W,H,H,optimal (local BFS path),True,False,1,6
+440,6.4,W,(-W>-(H+F)),(H+F),valid-alternative,True,False,1,5
+441,6.4,W,--(H+F),--(H+F),optimal (local BFS path),True,False,1,4
+442,6.4,W,--W,--W,optimal (local BFS path),True,False,1,2
+443,6.4,W,--W,--W,optimal (local BFS path),True,False,1,2
+444,6.4,W,--W,--W,optimal (local BFS path),True,False,1,2
+445,6.4,W,--(H+F),--(H+F),optimal (local BFS path),True,False,1,4
+446,6.4,W,(H+F),(H+F),optimal (local BFS path),True,False,1,5
+447,6.4,W,((H+F)>W),--(H+F),valid-alternative,True,False,2,4
+448,6.4,W,(-(H+F)+W),--(H+F),valid-alternative,True,False,1,4
+449,6.4,W,(--H+--F),--(H+F),valid-alternative,True,False,1,4
+450,6.4,W,--(H+F),--(H+F),optimal (local BFS path),True,False,1,4
+451,6.4,W,(H+F),(H+F),optimal (local BFS path),True,False,1,5
+452,6.4,W,H,H,optimal (local BFS path),True,False,1,6
+453,6.4,W,--(H+F),--(H+F),optimal (local BFS path),True,False,1,4
+454,6.4,W,(W+-(H+F)),--(H+F),valid-alternative,True,False,1,4
+455,6.4,W,((W+-H)*(W+-F)),(H+F),valid-alternative,True,False,1,5
+456,6.4,W,--(H+F),--(H+F),optimal (local BFS path),True,False,1,4
+457,6.4,W,(W+-H),(H+F),valid-alternative,True,False,1,5
+458,6.4,W,(W+-(H+F)),--(H+F),valid-alternative,True,False,1,4
+459,6.4,W,W,W,optimal (local BFS path),True,False,1,1
+460,6.4,W,--W,--W,optimal (local BFS path),True,False,1,2
+461,6.4,W,H,H,optimal (local BFS path),True,False,1,6
+462,6.5,(N>-J),(C>-J),(C>-J),optimal (local BFS path),True,False,1,2
+463,6.5,(N>-J),(C>-J),(C>-J),optimal (local BFS path),True,False,1,2
+464,6.5,(N>-J),((-J>C)*(C>-J)),(N>-J),valid-alternative,True,False,1,1
+465,6.5,(N>-J),((C>-J)*(-J>C)),((C>-J)*(-J>C)),optimal (local BFS path),True,False,1,3
+466,6.5,(N>-J),(N>-J),(N>-J),optimal (local BFS path),True,False,1,1
+467,6.5,(N>-J),((C>-J)*(-J>C)),((C>-J)*(-J>C)),optimal (local BFS path),True,False,1,3
+468,6.5,(N>-J),(N>-J),(N>-J),optimal (local BFS path),True,False,1,1
+469,6.5,(N>-J),(N>-J),(N>-J),optimal (local BFS path),True,False,1,1
+470,6.5,(N>-J),(N>-J),(N>-J),optimal (local BFS path),True,False,1,1
+471,6.5,(N>-J),(C>-J),(C>-J),optimal (local BFS path),True,False,1,2
+472,6.5,(N>-J),(C>-J),(C>-J),optimal (local BFS path),True,False,1,2
+473,6.6,(Y>C),((-P>-C)*(-C>-P)),((-P>-C)*(-C>-P)),optimal (local BFS path),True,False,1,4
+474,6.6,(Y>C),(P>C),(P>C),optimal (local BFS path),True,False,1,2
+475,6.6,(Y>C),(Y>P),(Y>P),optimal (local BFS path),True,False,1,2
+476,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+477,6.6,(Y>C),(P>C),(P>C),optimal (local BFS path),True,False,1,2
+478,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+479,6.6,(Y>C),((Y>P)*(P>Y)),(P>C),already-known (not a new step),False,True,0,2
+480,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+481,6.6,(Y>C),(P>--C),(P>C),valid-alternative,True,False,1,2
+482,6.6,(Y>C),(-P>-C),(-C>-P),valid-alternative,True,False,1,3
+483,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+484,6.6,(Y>C),(--P>--C),(P>C),valid-alternative,True,False,1,2
+485,6.6,(Y>C),(P>C),(P>C),optimal (local BFS path),True,False,1,2
+486,6.6,(Y>C),(P>C),(P>C),optimal (local BFS path),True,False,1,2
+487,6.6,(Y>C),(Y>P),(Y>P),optimal (local BFS path),True,False,1,2
+488,6.6,(Y>C),(P>--C),(P>C),valid-alternative,True,False,1,2
+489,6.6,(Y>C),(C>P),(-C>-P),valid-alternative,True,False,1,3
+490,6.6,(Y>C),(P>C),(P>C),optimal (local BFS path),True,False,1,3
+491,6.6,(Y>C),((-P>-C)*(-C>-P)),((-P>-C)*(-C>-P)),optimal (local BFS path),True,False,1,4
+492,6.6,(Y>C),(--P>C),(Y>P),valid-alternative,True,False,1,2
+493,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+494,6.6,(Y>C),((Y>P)*(P>Y)),((-P>-C)*(-C>-P)),valid-alternative,True,False,1,4
+495,6.6,(Y>C),((Y>P)*(P>Y)),(-C>-P),valid-alternative,True,False,1,3
+496,6.6,(Y>C),(Y>P),(Y>P),optimal (local BFS path),True,False,1,2
+497,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+498,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+499,6.6,(Y>C),(C>--Y),(-C>-P),valid-alternative,True,False,1,3
+500,6.6,(Y>C),(P>C),(P>C),optimal (local BFS path),True,False,1,2
+501,6.6,(Y>C),(P>C),(P>C),optimal (local BFS path),True,False,1,2
+502,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+503,6.6,(Y>C),(-C>-P),(-C>-P),optimal (local BFS path),True,False,1,3
+504,6.6,(Y>C),(P>C),(P>C),optimal (local BFS path),True,False,1,2
+505,6.6,(Y>C),((-P>-C)*(-C>-P)),((-P>-C)*(-C>-P)),optimal (local BFS path),True,False,1,4
+506,6.6,(Y>C),(P>--C),(P>C),valid-alternative,True,False,1,2
+507,6.6,(Y>C),(Y>C),(Y>C),optimal (local BFS path),True,False,1,1
+508,6.6,(Y>C),(Y>P),(Y>P),optimal (local BFS path),True,False,1,2
+509,6.7,(B>-N),(-N+B),(J+-N),valid-alternative,True,False,1,3
+510,6.7,(B>-N),(-J>-N),(-J>-N),optimal (local BFS path),True,False,1,2
+511,6.7,(B>-N),(B>-J),(B>-J),optimal (local BFS path),True,False,1,2
+512,6.7,(B>-N),(-J>-N),(-J>-N),optimal (local BFS path),True,False,1,2
+513,6.7,(B>-N),(J+-N),(J+-N),optimal (local BFS path),True,False,1,3
+514,6.7,(B>-N),(-J>-N),(J+-N),valid-alternative,True,False,2,3
+515,6.7,(B>-N),(-J>-N),(J+-N),valid-alternative,True,False,2,3
+516,6.7,(B>-N),(N>B),(J+-N),valid-alternative,True,False,1,3
